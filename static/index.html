@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Resuma textos de forma simples com inteligência artificial.">
+  <title>MiniAI — Resumidor de textos</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="/static/script.js" defer></script>
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <a class="brand" href="/" aria-label="MiniAI início"><span class="brand-mark">M</span> MiniAI</a>
+      <span class="header-note">Resumos com inteligência artificial</span>
+    </header>
+
+    <section class="intro">
+      <span class="eyebrow">SIMPLES. RÁPIDO. DIRETO.</span>
+      <h1>Menos texto.<br><span>Mais clareza.</span></h1>
+      <p>Transforme textos longos em resumos objetivos em poucos segundos.</p>
+    </section>
+
+    <section class="workspace" aria-label="Resumir texto">
+      <label for="source-text">Seu texto</label>
+      <textarea id="source-text" maxlength="20000"
+        placeholder="Cole ou escreva aqui o texto que deseja resumir..." rows="9"></textarea>
+      <div class="input-meta">
+        <span id="char-count">0 / 20.000 caracteres</span>
+        <span>Não inclua informações confidenciais.</span>
+      </div>
+      <button id="summarize-button" type="button">
+        <span id="button-label">Resumir texto</span>
+        <span aria-hidden="true">→</span>
+      </button>
+
+      <p id="message" class="message" role="status" aria-live="polite"></p>
+
+      <section id="result" class="result" hidden>
+        <div class="result-heading">
+          <h2>Resumo</h2>
+          <button id="copy-button" class="copy-button" type="button">Copiar</button>
+        </div>
+        <p id="summary-text"></p>
+      </section>
+    </section>
+
+    <footer>MiniAI <span>·</span> Feito para simplificar a leitura.</footer>
+  </main>
+</body>
+</html>
