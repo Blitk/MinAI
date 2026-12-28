@@ -20,7 +20,7 @@ Aplicação web minimalista que utiliza a API do Google Gemini para transformar 
 1. Clone o repositório e entre na pasta do projeto:
 
    ```bash
-   git clone <URL_DO_REPOSITORIO>
+   git clone <https://github.com/blitk/MinAi>
    cd MiniAI
    ```
 
